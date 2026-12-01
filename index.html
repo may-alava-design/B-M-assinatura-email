@@ -294,7 +294,7 @@
 // As imagens da assinatura precisam estar neste endereço, em HTTPS, porque
 // o e-mail carrega as imagens de lá. Ajuste se o nome do repo for outro.
 const BASE_URL = 'https://may-alava-design.github.io/B-M-assinatura-email/';
-const LOGO_URL = BASE_URL + 'logo-assinatura.png';   // PNG com 2x o tamanho exibido (380 px para 190 px)
+const LOGO_URL = BASE_URL + 'logo-assinatura-v2.png';   // PNG com 2x o tamanho exibido (380 px para 190 px)
 const IG_ICON_URL = BASE_URL + 'IG.png';              // PNG 22 px (exibido a 11 px)
 
 // Domínio e Instagram confirmados. Se algum valor voltar a ter "CONFIRMAR", aparece um aviso na página.
@@ -326,7 +326,7 @@ function buildSignatureHTML(name, title, phone) {
   const midnight = '#1A2332';
   const muted = '#666666';
   const logoSrc = LOGO_URL;
-  const logoWidth = 198;
+  const logoWidth = 204;
 
   return `<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:${fontStack};">
   <tr>
@@ -346,8 +346,8 @@ function buildSignatureHTML(name, title, phone) {
         </td></tr>` : ''}
 
         <!-- Bloco 2: Logo -->
-        <tr><td style="padding-top:24px;padding-bottom:10px;">
-          <img src="${logoSrc}" alt="Barbosa & Mendes Advogados & Associados" width="${logoWidth}" style="display:block;border:0;height:auto;">
+        <tr><td style="padding-top:23px;padding-bottom:9px;">
+          <img src="${logoSrc}" alt="Barbosa & Mendes Advogados & Associados" width="${logoWidth}" style="display:block;border:0;height:auto;margin-left:-7px;">
         </td></tr>
 
         <!-- Bloco 3: Endereço + Tel + Website -->
