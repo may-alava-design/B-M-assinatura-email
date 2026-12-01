@@ -326,7 +326,7 @@ function buildSignatureHTML(name, title, phone) {
   const midnight = '#1A2332';
   const muted = '#666666';
   const logoSrc = LOGO_URL;
-  const logoWidth = 190;
+  const logoWidth = 198;
 
   return `<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:${fontStack};">
   <tr>
@@ -346,7 +346,7 @@ function buildSignatureHTML(name, title, phone) {
         </td></tr>` : ''}
 
         <!-- Bloco 2: Logo -->
-        <tr><td style="padding-top:30px;padding-bottom:16px;">
+        <tr><td style="padding-top:24px;padding-bottom:10px;">
           <img src="${logoSrc}" alt="Barbosa & Mendes Advogados & Associados" width="${logoWidth}" style="display:block;border:0;height:auto;">
         </td></tr>
 
@@ -357,8 +357,8 @@ function buildSignatureHTML(name, title, phone) {
         <tr><td style="padding-bottom:2px;">
           <span style="font-family:${fontStack};font-size:11px;color:${muted};">${ADDR2}</span>
         </td></tr>
-        <tr><td style="padding-top:0px;">
-          <a href="${WEBSITE_URL}" style="font-family:${fontStack};font-size:11px;font-weight:700;color:${brass};text-decoration:none;">${WEBSITE}</a>${DOT}<img src="${IG_ICON_URL}" alt="Instagram" width="11" height="11" style="display:inline-block;vertical-align:middle;border:0;">&nbsp;<a href="${IG_URL}" style="font-family:${fontStack};font-size:11px;color:${brass};text-decoration:none;vertical-align:middle;">${IG_HANDLE}</a>
+        <tr><td>
+          <span style="font-family:${fontStack};font-size:11px;"><a href="${WEBSITE_URL}" style="font-family:${fontStack};font-size:11px;font-weight:700;color:${brass};text-decoration:none;">${WEBSITE}</a><span style="white-space:nowrap;">&nbsp;&nbsp;<span style="color:${brass};font-size:7px;vertical-align:middle;">&#9679;</span>&nbsp;</span> <span style="white-space:nowrap;"><img src="${IG_ICON_URL}" alt="Instagram" width="11" height="11" style="display:inline-block;vertical-align:middle;border:0;">&nbsp;<a href="${IG_URL}" style="font-family:${fontStack};font-size:11px;color:${brass};text-decoration:none;vertical-align:middle;">${IG_HANDLE}</a></span></span>
         </td></tr>
 
       </table>
